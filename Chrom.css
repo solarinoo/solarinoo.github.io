@@ -541,19 +541,19 @@ h3.left-menu-text {
  
 .left-menu__unread-message:before, .left-menu__user-notification.left-menu__unread-notifications:before,
 .notifications__comments.left-menu__user-notification:before   {
-content: "\e9b8";
+    content: "🍃";
 }
 
 
  
 .blog__about.mb-3 h3.left-menu-text:before {
-    content: "\eb0b";
+      content: "🍃";
 }
 .blog__about h3.left-menu-text:before {
-    content: "\eb0b";
+     content: "🍃";
 }
 .blog__tags h3.left-menu-text:before {
-    content: "\ea07";
+      content: "🍃";
 }
 .blog__about.mb-3  h3.left-menu-text:before, .blog__about h3.left-menu-text:before, .blog__tags h3.left-menu-text:before,
 .left-menu__unread-message:before, .left-menu__user-notification.left-menu__unread-notifications:before,
@@ -705,7 +705,7 @@ background-size: 100% 40%;
 }
 
 .datebg:after {
-    content: "\eca0";
+    content: "---";
     font-family: 'cappuccicons';
     font-size: 15px;
     text-align: center;
