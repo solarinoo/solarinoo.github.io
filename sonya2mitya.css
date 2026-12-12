@@ -5,10 +5,10 @@
 /*1*/
 
 html {
-cursor: url(https://cdn.pixsafe.online/pixsafe/albums/7Fil1/Pikselnyyportretserebrovolosogogeroya_s2TTd.png), pointer;
+cursor: url(https://i1.beon.fun/29/35/3529/99/2046799/Pikselnyy-portret-serebrovolosogo-geroya.png), pointer;
 }
-.left-menu-text.mb-3 [name="posts-bymonth"], [href="#footer"], button, input, a,img,span,label.menu__btn,button, .fa-heart:hover:before, .fa-retweet:hover:before, .fa-bookmark:hover:before, .fa-exclamation-triangle:hover:before, .fa-quote-left:hover:before, [class="post-opt col-12 col-md-6"] span:hover, .post-opt a:hover, [onclick="deleteComment(this)"]:hover {
-cursor: url(https://cdn.pixsafe.online/pixsafe/albums/T2PqN/ts_feZpI.png), pointer !important;
+button, input, a,img,span,label.menu__btn,button, .fa-heart:hover:before, .fa-retweet:hover:before, .fa-bookmark:hover:before, .fa-exclamation-triangle:hover:before, .fa-quote-left:hover:before, [class="post-opt col-12 col-md-6"] span:hover, .post-opt a:hover, [onclick="deleteComment(this)"]:hover {
+cursor: url(https://i1.beon.fun/29/35/3529/1/2046801/c.png), pointer !important;
 }
 
 * {
@@ -33,7 +33,7 @@ div#app {
 }
 
 body {
-background: url(https://cdn.pixsafe.online/pixsafe/albums/SfrtQ/12_RqzSO.png)  repeat fixed;
+background: url(https://i1.beon.fun/29/35/3529/97/2046797/12.png)  repeat fixed;
 background-size: cover;
 }
 body:before {
@@ -42,7 +42,7 @@ body:before {
     width: 100%;
     height: 100%;
     animation: star 50s linear alternate infinite;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/SfrtQ/13_5QDc9.png) repeat fixed;
+    background: url(https://i1.beon.fun/29/35/3529/98/2046798/13.png) repeat fixed;
     background-size: 40%;
     transform: scale(-1);
     z-index: -1;
@@ -61,7 +61,7 @@ div#app::before {
     content: '';
     height: 375px;
     display: block;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/NIVvG/mestovverkhu2_29hsu.png) no-repeat center / 60%;
+    background: url(https://i1.beon.fun/29/35/3529/4/2046804/mestovverkhu2_29hsu.png) no-repeat center / 60%;
     background-position-y: -25px;
     filter: drop-shadow(-3px 3px 0px #00000030);
 }
@@ -207,7 +207,7 @@ font-size:0px;
     content: '';
     display: block;
     height: 290px;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/MKrpM/namenyu_dJXHq.png) no-repeat center;
+    background: url(https://i1.beon.fun/29/35/3529/5/2046805/namenyu_dJXHq.png) no-repeat center;
     background-size: contain;
     filter: drop-shadow(-4px 1px 0px #00000030);
     transform: scale(-1, 1);
@@ -271,7 +271,7 @@ h3.left-menu-text:before {
     width: 45px;
     height: 45px;
     font-size: 0px;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/crhPf/22_kVn6I.png) no-repeat top right;
+    background: url(https://i1.beon.fun/29/35/3529/2/2046802/22_kVn6I.png) no-repeat top right;
     background-size: contain;
     transform: scale(-1, 1);
     filter: drop-shadow(2px 1px 0px #00000040);
@@ -325,7 +325,7 @@ padding: 2px;
     width: 500px;
     height: 500px;
     font-size: 0px;
-    background: url(https://i1.beon.fun/29/35/3529/51/2021851/1222.png) no-repeat top right;
+    background: url(https://i1.beon.fun/29/35/3529/6/2046806/1222.png) no-repeat top right;
     background-size: contain;
     transform: rotate(40deg);
     filter: hue-rotate(335deg) contrast(1.4);
@@ -359,7 +359,7 @@ a.navbar-brand {
     font-size: 14px;
     color: transparent !important;
     text-shadow: none!important;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/tPK0k/ikonkibeona_FNYEi.png) no-repeat center;
+    background: url(https://i1.beon.fun/29/35/3529/3/2046803/ikonkibeona_FNYEi.png) no-repeat center;
     background-size: contain;
     width: 60px;
     height: 60px;
@@ -399,7 +399,7 @@ color: #000!important;
     width: 85px;
     height: 85px;
     font-size: 0px;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/ihs8a/ugolokzapisey_7yjEN.png) no-repeat top right;
+    background: url(https://i1.beon.fun/29/35/3529/0/2046800/ugolok-zapisey.png) no-repeat top right;
     background-size: contain;
     transform: scale(-1, 1);
     filter: drop-shadow(2px 2px 0px #00000030);
@@ -419,10 +419,10 @@ outline-offset: -4px;
 
 
 .quotation {
-    border-left: 2px solid #b0addc;
+    border-left: 2px solid #f1d5a4;
     font-weight: 500;
-    color: #000000;
-    background: #928cd382;
+    color: #856c41;
+    background: #f5d49c5c;
     font-size: 14px;
     line-height: 1.45;
     padding-left: 5px;
@@ -499,7 +499,7 @@ h1 {
     width: 35px;
     height: 35px;
     font-size: 0px;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/0W89P/vmestotsvetkasolntsa_gp02I.png) no-repeat top right;
+    background: url(https://i1.beon.fun/29/35/3529/8/2046808/vmestotsvetkasolntsa_gp02I.png) no-repeat top right;
     background-size: contain;
     transform: rotate(20deg);
     filter: drop-shadow(-3px 2px 0px #00000030);
@@ -514,7 +514,7 @@ h1 {
     width: 70px;
     height: 70px;
     font-size: 0px;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/crhPf/22_kVn6I.png) no-repeat top right;
+    background: url(https://i1.beon.fun/29/35/3529/2/2046802/22_kVn6I.png) no-repeat top right;
     background-size: contain;
     transform: rotate( -10deg);
     /* filter: drop-shadow(2px 2px 0px #00000030); */
@@ -937,7 +937,7 @@ div#app::before {
     content: '';
 height: 275px!important;
     display: block;
-    background: url(https://cdn.pixsafe.online/pixsafe/albums/NIVvG/mestovverkhu2_29hsu.png) no-repeat center / 60%;
+    background: url(https://i1.beon.fun/29/35/3529/4/2046804/mestovverkhu2_29hsu.png) no-repeat center / 60%;
     background-position-y: -25px;
     background-size: cover!important;
 }
